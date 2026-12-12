@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <PackageId>X12Parser.Shared</PackageId>
+    <Description>Shared models, enumerations, and extensions for X12Parser (.NET 10.0).</Description>
+    <RootNamespace>X12Parser.Shared</RootNamespace>
+    <AssemblyName>X12.Shared</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\X12Parser.Specifications\X12Parser.Specifications.csproj" />
+  </ItemGroup>
+
+</Project>

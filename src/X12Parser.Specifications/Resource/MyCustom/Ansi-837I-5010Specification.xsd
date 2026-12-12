@@ -1,0 +1,1723 @@
+<?xml version="1.0"?>
+<xs:schema elementFormDefault="qualified" id="GeneratedFromSchemaNode" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="TransactionSpecification">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Segment">
+          <xs:complexType>
+            <xs:attribute name="SegmentId" type="xs:string" />
+            <xs:attribute name="Usage" type="xs:string" />
+            <xs:attribute name="Repeat" type="xs:string" />
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Loop__1000A">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" type="xs:string" />
+              <xs:element name="StartingSegment">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="EntityIdentifier">
+                      <xs:complexType>
+                        <xs:attribute name="Code" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="SegmentId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="Repeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Segment">
+                <xs:complexType>
+                  <xs:attribute name="SegmentId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="Repeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="LoopId" type="xs:string" />
+            <xs:attribute name="Usage" type="xs:string" />
+            <xs:attribute name="LoopRepeat" type="xs:string" />
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Loop__1000B">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" type="xs:string" />
+              <xs:element name="StartingSegment">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="EntityIdentifier">
+                      <xs:complexType>
+                        <xs:attribute name="Code" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="SegmentId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="Repeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="LoopId" type="xs:string" />
+            <xs:attribute name="Usage" type="xs:string" />
+            <xs:attribute name="LoopRepeat" type="xs:string" />
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Loop__2000A">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" type="xs:string" />
+              <xs:element name="Segment">
+                <xs:complexType>
+                  <xs:attribute name="SegmentId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="Repeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Loop__2010AA">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="xs:string" />
+                    <xs:element name="StartingSegment">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="EntityIdentifier">
+                            <xs:complexType>
+                              <xs:attribute name="Code" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Segment">
+                      <xs:complexType>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="LoopId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="LoopRepeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Loop__2010AB">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="xs:string" />
+                    <xs:element name="StartingSegment">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="EntityIdentifier">
+                            <xs:complexType>
+                              <xs:attribute name="Code" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Segment">
+                      <xs:complexType>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="LoopId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="LoopRepeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Loop__2010AC">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="xs:string" />
+                    <xs:element name="StartingSegment">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="EntityIdentifier">
+                            <xs:complexType>
+                              <xs:attribute name="Code" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Segment">
+                      <xs:complexType>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="LoopId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="Repeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="LoopId" type="xs:string" />
+            <xs:attribute name="Usage" type="xs:string" />
+            <xs:attribute name="LevelCode" type="xs:string" />
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Loop__2000B">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" type="xs:string" />
+              <xs:element name="Segment">
+                <xs:complexType>
+                  <xs:attribute name="SegmentId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="Repeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Loop__2010BA">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="xs:string" />
+                    <xs:element name="StartingSegment">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="EntityIdentifier">
+                            <xs:complexType>
+                              <xs:attribute name="Code" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Segment">
+                      <xs:complexType>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="LoopId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="LoopRepeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Loop__2010BB">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="xs:string" />
+                    <xs:element name="StartingSegment">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="EntityIdentifier">
+                            <xs:complexType>
+                              <xs:attribute name="Code" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Segment">
+                      <xs:complexType>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="LoopId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="LoopRepeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Loop__2300">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="xs:string" />
+                    <xs:element name="StartingSegment">
+                      <xs:complexType>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Segment">
+                      <xs:complexType>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310A">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310B">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310C">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310D">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310E">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310F">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2320">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330A">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330B">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330C">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330D">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330E">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330F">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330G">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330H">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330I">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2400">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2410">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2420A">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2420B">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2420C">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2420D">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2430">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="LoopId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="LoopRepeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="LoopId" type="xs:string" />
+            <xs:attribute name="Usage" type="xs:string" />
+            <xs:attribute name="LevelCode" type="xs:string" />
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Loop__2000C">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" type="xs:string" />
+              <xs:element name="Segment">
+                <xs:complexType>
+                  <xs:attribute name="SegmentId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="Repeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Loop__2010CA">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="xs:string" />
+                    <xs:element name="StartingSegment">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="EntityIdentifier">
+                            <xs:complexType>
+                              <xs:attribute name="Code" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Segment">
+                      <xs:complexType>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="LoopId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="LoopRepeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Loop__2300">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="xs:string" />
+                    <xs:element name="StartingSegment">
+                      <xs:complexType>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Segment">
+                      <xs:complexType>
+                        <xs:attribute name="SegmentId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="Repeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310A">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310B">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310C">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310D">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310E">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2310F">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntityIdentifier">
+                                  <xs:complexType>
+                                    <xs:attribute name="Code" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2320">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330A">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330B">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330C">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330D">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330E">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330F">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330G">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330H">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2330I">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Loop__2400">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="xs:string" />
+                          <xs:element name="StartingSegment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Segment">
+                            <xs:complexType>
+                              <xs:attribute name="SegmentId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="Repeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2410">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2420A">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2420B">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2420C">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2420D">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="EntityIdentifier">
+                                        <xs:complexType>
+                                          <xs:attribute name="Code" type="xs:string" />
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Loop__2430">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="xs:string" />
+                                <xs:element name="StartingSegment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="Segment">
+                                  <xs:complexType>
+                                    <xs:attribute name="SegmentId" type="xs:string" />
+                                    <xs:attribute name="Usage" type="xs:string" />
+                                    <xs:attribute name="Repeat" type="xs:string" />
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute name="LoopId" type="xs:string" />
+                              <xs:attribute name="Usage" type="xs:string" />
+                              <xs:attribute name="LoopRepeat" type="xs:string" />
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="LoopId" type="xs:string" />
+                        <xs:attribute name="Usage" type="xs:string" />
+                        <xs:attribute name="LoopRepeat" type="xs:string" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="LoopId" type="xs:string" />
+                  <xs:attribute name="Usage" type="xs:string" />
+                  <xs:attribute name="LoopRepeat" type="xs:string" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="LoopId" type="xs:string" />
+            <xs:attribute name="Usage" type="xs:string" />
+            <xs:attribute name="LevelCode" type="xs:string" />
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="TransactionSetIdentifierCode" type="xs:string" />
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

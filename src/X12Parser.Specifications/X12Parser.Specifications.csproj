@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <PackageId>X12Parser.Specifications</PackageId>
+    <Description>Embedded ANSI ASC X12 transaction set and segment specifications (323 XML specs) for X12Parser (.NET 10.0).</Description>
+    <RootNamespace>X12Parser.Specifications</RootNamespace>
+    <AssemblyName>X12.Specifications</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resource\**\*.xml" />
+    <None Include="Resource\X12ParserSpecification.xsd">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

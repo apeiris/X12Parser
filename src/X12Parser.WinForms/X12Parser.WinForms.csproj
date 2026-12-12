@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>Library</OutputType>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<RootNamespace>X12Parser.WinForms</RootNamespace>
+		<AssemblyName>X12Parser.WinForms</AssemblyName>
+		<!-- NuGet Package Metadata -->
+		<IsPackable>true</IsPackable>
+		<PackageId>X12NetCore</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>Anton Peiris</Authors>
+		<Company>Iris Systems, Toronto, Canada</Company>
+		<Description>WinForms controls and X12 payload serialization/deserialization for .NET Core.</Description>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<!-- Hook custom target so NuGet includes the PrivateAssets="all" project DLLs -->
+		<TargetsForTfmSpecificBuildOutput>$(TargetsForTfmSpecificBuildOutput);CopyProjectReferencesToPackage</TargetsForTfmSpecificBuildOutput>
+	</PropertyGroup>
+	<ItemGroup>
+		<None Include="..\..\README.md" Link="README.md" Pack="true" PackagePath="\" />
+	</ItemGroup>
+	<ItemGroup>
+		<!-- Stop the WinForms ApplicationConfiguration source generator from running on a Library -->
+		<CompilerVisibleProperty Remove="ApplicationVisualStyles" />
+		<CompilerVisibleProperty Remove="ApplicationUseCompatibleTextRendering" />
+		<CompilerVisibleProperty Remove="ApplicationHighDpiMode" />
+		<CompilerVisibleProperty Remove="ApplicationDefaultFont" />
+		<ProjectReference Include="..\X12Parser.Parsing\X12Parser.Parsing.csproj" PrivateAssets="all" />
+		<ProjectReference Include="..\X12Parser.Shared\X12Parser.Shared.csproj" PrivateAssets="all" />
+		<ProjectReference Include="..\X12Parser.Specifications\X12Parser.Specifications.csproj" PrivateAssets="all" />
+		<ProjectReference Include="..\X12Parser.Transformations\X12Parser.Transformations.csproj" PrivateAssets="all" />
+	</ItemGroup>
+	<ItemGroup>
+		<Compile Remove="Program.cs" />
+	</ItemGroup>
+
+	<!-- Copy the referenced projects' DLLs and XML docs into the same lib\<tfm>\ folder inside the .nupkg -->
+	<Target Name="CopyProjectReferencesToPackage" DependsOnTargets="BuildOnlySettings;ResolveReferences">
+		<ItemGroup>
+			<BuildOutputInPackage Include="@(ReferenceCopyLocalPaths-&gt;WithMetadataValue('ReferenceSourceTarget', 'ProjectReference')-&gt;WithMetadataValue('PrivateAssets', 'all'))" />
+		</ItemGroup>
+	</Target>
+
+</Project>

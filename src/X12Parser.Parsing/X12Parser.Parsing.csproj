@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <PackageId>X12Parser.Parsing</PackageId>
+    <Description>Open source parsing utilities for ANSI ASC X12 EDI document handling (.NET 10.0).</Description>
+    <RootNamespace>X12Parser.Parsing</RootNamespace>
+    <AssemblyName>X12.Parsing</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\X12Parser.Shared\X12Parser.Shared.csproj" />
+    <ProjectReference Include="..\X12Parser.Specifications\X12Parser.Specifications.csproj" />
+    <ProjectReference Include="..\X12Parser.Transformations\X12Parser.Transformations.csproj" />
+  </ItemGroup>
+
+</Project>

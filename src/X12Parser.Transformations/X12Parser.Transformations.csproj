@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <PackageId>X12Parser.Transformations</PackageId>
+    <Description>XSLT transformation services (X12-XML to X12 and HTML) for X12Parser (.NET 10.0).</Description>
+    <RootNamespace>X12Parser.Transformations</RootNamespace>
+    <AssemblyName>X12.Transformations</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\**\*.xslt" />
+  </ItemGroup>
+
+</Project>
