@@ -22,7 +22,9 @@ Originally forked from [Inteligenz/X12Parser](https://github.com/Inteligenz/X12P
 - **WinForms Workbench**: Includes `X12Parser.WinForms` for loading X12 files, parsing to XML, transforming XML back to X12, and viewing parser warnings interactively[cite: 1].
 
 ## Solution Structure
+![Architecture Diagram](https://github.com/apeiris/X12Parser/blob/master/assets/architecture.png)
 
+![X12NetCore](https://raw.githubusercontent.com/apeiris/X12Parser/main/assets/architecture.png)
 <p align="center">
   <img src="https://raw.githubusercontent.com/apeiris/X12Parser/main/assets/x12netcore-decal.png" alt="X12NetCore" width="280" />
 </p>
