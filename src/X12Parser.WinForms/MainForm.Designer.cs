@@ -27,6 +27,7 @@ partial class MainForm
     private TextBox txtLog = null!;
     private StatusStrip statusStrip = null!;
     private ToolStripStatusLabel lblStatus = null!;
+    private ToolStripStatusLabel lblCursor = null!;
 
     protected override void Dispose(bool disposing)
     {
@@ -61,6 +62,7 @@ partial class MainForm
         txtLog = new TextBox();
         statusStrip = new StatusStrip();
         lblStatus = new ToolStripStatusLabel();
+        lblCursor = new ToolStripStatusLabel();
 
         toolStrip.SuspendLayout();
         ((System.ComponentModel.ISupportInitialize)splitMain).BeginInit();
@@ -196,9 +198,16 @@ partial class MainForm
         txtLog.ScrollBars = ScrollBars.Vertical;
 
         // statusStrip
-        statusStrip.Items.Add(lblStatus);
+        statusStrip.Items.AddRange(new ToolStripItem[] { lblStatus, lblCursor });
         lblStatus.Name = "lblStatus";
+        lblStatus.Spring = true;
+        lblStatus.TextAlign = ContentAlignment.MiddleLeft;
         lblStatus.Text = "Ready";
+
+        lblCursor.Name = "lblCursor";
+        lblCursor.BorderSides = ToolStripStatusLabelBorderSides.Left;
+        lblCursor.Padding = new Padding(8, 0, 8, 0);
+        lblCursor.Text = "X12  Ln 1, Col 1";
 
         // MainForm
         AutoScaleDimensions = new SizeF(7F, 15F);

@@ -13,6 +13,35 @@ public partial class MainForm : Form
     public MainForm()
     {
         InitializeComponent();
+        AttachCursorTracker(txtX12, "X12");
+        AttachCursorTracker(txtXml, "XML");
+        UpdateCursorLocation(txtX12, "X12");
+    }
+
+    private void AttachCursorTracker(TextBox editor, string editorName)
+    {
+        editor.Enter += (_, _) => UpdateCursorLocation(editor, editorName);
+        editor.KeyUp += (_, _) => UpdateCursorLocation(editor, editorName);
+        editor.MouseUp += (_, _) => UpdateCursorLocation(editor, editorName);
+        editor.TextChanged += (_, _) =>
+        {
+            if (editor.Focused)
+            {
+                UpdateCursorLocation(editor, editorName);
+            }
+        };
+    }
+
+    private void UpdateCursorLocation(TextBox editor, string editorName)
+    {
+        int index = editor.SelectionStart;
+        int line = editor.GetLineFromCharIndex(index);
+        int lineStart = editor.GetFirstCharIndexFromLine(line);
+        int col = index - lineStart + 1;
+
+        lblCursor.Text = editor.SelectionLength > 0
+            ? $"{editorName}  Ln {line + 1}, Col {col} (Sel {editor.SelectionLength})"
+            : $"{editorName}  Ln {line + 1}, Col {col}";
     }
 
     private X12Parser.Parsing.X12Parser CreateParser()
