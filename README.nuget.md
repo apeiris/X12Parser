@@ -1,5 +1,5 @@
 ﻿<p align="center">
-  <img src="assets/x12netcore-decal.png" alt="X12NetCore" width="280" />
+  <img src="https://raw.githubusercontent.com/apeiris/X12Parser/main/assets/x12netcore-decal.png" alt="X12NetCore" width="280" />
 </p>
 
 

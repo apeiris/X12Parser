@@ -11,14 +11,14 @@
 		<!-- NuGet Package Metadata -->
 		<IsPackable>true</IsPackable>
 		<PackageId>X12NetCore</PackageId>
-		<Version>1.0.4</Version>
+		<Version>1.0.6</Version>
 		<Authors>Anton Peiris</Authors>
 		<Company>Iris Systems, Toronto, Canada</Company>
 		<Description>WinForms controls and X12 payload serialization/deserialization for .NET Core.</Description>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<PackageIcon>x12netcore-decal.png</PackageIcon>
-		<PackageTags>X12;EDI;Parser;HIPAA;net10</PackageTags>
+		<PackageTags>X12;EDI;Parser;HIPAA;net10;core;SkiaMapper</PackageTags>
 		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 
 		<!-- Displays the clickable "Source repository" link on NuGet.org -->
@@ -34,8 +34,8 @@
 	</PropertyGroup>
 
 	<ItemGroup>
+		<None Include="..\assets\**\*.*" Pack="true" PackagePath="assets" />
 		<None Include="..\..\README.nuget.md" Link="README.nuget.md" Pack="true" PackagePath="\" />
-		<None Include="..\..\assets\x12netcore-decal.png" Link="x12netcore-decal.png" Pack="true" PackagePath="\" />
 		<None Include="D:\REPOS\apeiris\X12Parser\README.nuget.md" Link="README.nuget.md" />
 	</ItemGroup>
 
@@ -53,6 +53,10 @@
 
 	<ItemGroup>
 		<Compile Remove="Program.cs" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="D:\REPOS\apeiris\X12Parser\assets\x12netcore-decal.png" Link="x12netcore-decal.png" />
 	</ItemGroup>
 
 	<!-- Copy the referenced projects' DLLs and XML docs into the same lib\<tfm>\ folder inside the .nupkg -->
