@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <PackageId>X12NetCore</PackageId>
+    <Version>1.1.1</Version>
+    <IsPackable>true</IsPackable>
+    <Authors>Anton Peiris</Authors>
+    <Company>Iris Systems, Toronto, Canada</Company>
+    <Description>ANSI ASC X12 EDI parser, specifications, models, and XSLT transformations for .NET 10.0.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.nuget.md</PackageReadmeFile>
+    <PackageIcon>x12netcore-decal.png</PackageIcon>
+    <PackageTags>X12;EDI;Parser;HIPAA;net10;core</PackageTags>
+
+    <RepositoryUrl>https://github.com/apeiris/X12Parser</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+
+    <TargetsForTfmSpecificBuildOutput>$(TargetsForTfmSpecificBuildOutput);CopyProjectReferencesToPackage</TargetsForTfmSpecificBuildOutput>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.nuget.md" Pack="true" PackagePath="\" />
+    <None Include="..\X12Parser.Specifications\Resource\**\*" LinkBase="Resource" Pack="true" PackagePath="contentFiles\any\any\Resource;content\Resource" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\X12Parser.Parsing\X12Parser.Parsing.csproj" PrivateAssets="all" />
+    <ProjectReference Include="..\X12Parser.Shared\X12Parser.Shared.csproj" PrivateAssets="all" />
+    <ProjectReference Include="..\X12Parser.Specifications\X12Parser.Specifications.csproj" PrivateAssets="all" />
+    <ProjectReference Include="..\X12Parser.Transformations\X12Parser.Transformations.csproj" PrivateAssets="all" />
+  </ItemGroup>
+
+  <Target Name="CopyProjectReferencesToPackage" DependsOnTargets="BuildOnlySettings;ResolveReferences">
+    <ItemGroup>
+      <BuildOutputInPackage Include="@(ReferenceCopyLocalPaths-&gt;WithMetadataValue('ReferenceSourceTarget', 'ProjectReference')-&gt;WithMetadataValue('PrivateAssets', 'all'))" />
+    </ItemGroup>
+  </Target>
+
+</Project>
+

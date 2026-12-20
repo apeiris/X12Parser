@@ -88,22 +88,7 @@
       <Name>CLAIM INFORMATION</Name>
       <StartingSegment SegmentId="CLM" Usage="Required" Repeat="1"/>
       <!--Professional Segments-->
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="2"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
+      <Segment SegmentId="DTP" Usage="Situational" Repeat="17"/>
       <Segment SegmentId="PWK" Usage="Situational" Repeat="10"/>
       <Segment SegmentId="CN1" Usage="Situational" Repeat="1"/>
       <Segment SegmentId="AMT" Usage="Situational" Repeat="1"/>
@@ -456,22 +441,7 @@
       <Name>CLAIM INFORMATION</Name>
       <StartingSegment SegmentId="CLM" Usage="Required" Repeat="1"/>
       <!--Professional Segments-->
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="2"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
-      <Segment SegmentId="DTP" Usage="Situational" Repeat="1"/>
+      <Segment SegmentId="DTP" Usage="Situational" Repeat="17"/>
       <Segment SegmentId="PWK" Usage="Situational" Repeat="10"/>
       <Segment SegmentId="CN1" Usage="Situational" Repeat="1"/>
       <Segment SegmentId="AMT" Usage="Situational" Repeat="1"/>

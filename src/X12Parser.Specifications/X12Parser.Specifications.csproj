@@ -11,8 +11,10 @@
 
   <ItemGroup>
     <EmbeddedResource Include="Resource\**\*.xml" />
-    <None Include="Resource\X12ParserSpecification.xsd">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    <None Include="Resource\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Pack>true</Pack>
+      <PackagePath>contentFiles\any\any\Resource;content\Resource</PackagePath>
     </None>
   </ItemGroup>
 

@@ -1,13 +1,11 @@
-﻿<p align="center">
-  <img src="https://raw.githubusercontent.com/apeiris/X12Parser/main/assets/x12netcore-decal.png" alt="X12NetCore" width="280" />
-</p>
+﻿![Architecture Diagram](https://raw.githubusercontent.com/apeiris/X12Parser/443528e578ba6d67dfd435432d991fdf9701cde1/assets/x12netcore-decal.png)
 
 
 # X12Parser (.NET 10.0)
 
 A .NET 10.0 (`net10.0`) library and WinForms utility for parsing, inspecting, transforming, and serializing ANSI ASC X12 EDI payloads.
 
-Originally forked from [Inteligenz/X12Parser](https://github.com/Inteligenz/X12Parser)[cite: 1].
+Originally forked from [Inteligenz/X12Parser](https://github.com/Inteligenz/X12Parser)
 
 ## Ecosystem & Downstream Usage
 
@@ -22,11 +20,9 @@ Originally forked from [Inteligenz/X12Parser](https://github.com/Inteligenz/X12P
 - **WinForms Workbench**: Includes `X12Parser.WinForms` for loading X12 files, parsing to XML, transforming XML back to X12, and viewing parser warnings interactively[cite: 1].
 
 ## Solution Structure
-![Architecture Diagram](./assets/architecture.png)
+![Architecture Diagram](https://raw.githubusercontent.com/apeiris/X12Parser/443528e578ba6d67dfd435432d991fdf9701cde1/assets/architecture.png)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/apeiris/X12Parser/main/assets/x12netcore-decal.png" alt="X12NetCore" width="280" />
-</p>
+
 
 ## Quick Start
 
